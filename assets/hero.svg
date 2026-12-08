@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Talha — Mobile App Development Specialist at AI Systems</title>
+  <desc id="desc">Senior Flutter developer building Android and iOS apps with Clean Architecture, Riverpod, Firebase, Supabase and AI integrations. Based in Peshawar, Pakistan.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B14"/>
+      <stop offset="0.55" stop-color="#0B1628"/>
+      <stop offset="1" stop-color="#0B2B33"/>
+    </linearGradient>
+    <radialGradient id="orbTeal">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbGold">
+      <stop offset="0" stop-color="#E8C98A" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#E8C98A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#E8C98A"/>
+    </linearGradient>
+    <linearGradient id="accentLine" gradientUnits="userSpaceOnUse" x1="74" y1="0" x2="214" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#E8C98A"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#CFF7EE"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F1D30"/>
+      <stop offset="1" stop-color="#0A1422"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="380" rx="26"/></clipPath>
+    <clipPath id="phoneScreen"><rect x="938" y="50" width="148" height="290" rx="20"/></clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .up { opacity: 0; animation: up 0.9s cubic-bezier(.2,.75,.2,1) forwards; }
+    .fade { opacity: 0; animation: fade 1.2s ease forwards; }
+    .d1 { animation-delay: .15s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .6s; }
+    .d4 { animation-delay: .85s; } .d5 { animation-delay: 1.1s; } .d6 { animation-delay: 1.35s; }
+    @keyframes up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fade { to { opacity: 1; } }
+
+    .orb1 { animation: drift1 16s ease-in-out infinite alternate; }
+    .orb2 { animation: drift2 20s ease-in-out infinite alternate; }
+    @keyframes drift1 { from { transform: translate(0,0); } to { transform: translate(90px,40px); } }
+    @keyframes drift2 { from { transform: translate(0,0); } to { transform: translate(-110px,-30px); } }
+
+    .bar { stroke-dasharray: 140; stroke-dashoffset: 140; animation: draw 1.1s cubic-bezier(.65,0,.35,1) .7s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+
+    .role { opacity: 0; animation: cycle 12s cubic-bezier(.2,.7,.2,1) infinite; }
+    .r1 { animation-delay: 1.2s; } .r2 { animation-delay: 4.2s; } .r3 { animation-delay: 7.2s; } .r4 { animation-delay: 10.2s; }
+    @keyframes cycle {
+      0%   { opacity: 0; transform: translateY(12px); }
+      4%   { opacity: 1; transform: translateY(0); }
+      21%  { opacity: 1; transform: translateY(0); }
+      25%  { opacity: 0; transform: translateY(-12px); }
+      100% { opacity: 0; transform: translateY(-12px); }
+    }
+
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.2s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .65; } 100% { transform: scale(3.2); opacity: 0; } }
+
+    .phone { opacity: 0; animation: phoneIn 1.2s cubic-bezier(.2,.75,.2,1) .4s forwards; }
+    @keyframes phoneIn { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+    .float { animation: float 6s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+
+    .sweep { animation: sweep 2.8s ease-in-out infinite; }
+    @keyframes sweep { from { transform: translateX(-160px); } to { transform: translateX(180px); } }
+
+    .grow { transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); animation: grow 1s cubic-bezier(.2,.75,.2,1) forwards; }
+    .g1 { animation-delay: 1.3s; } .g2 { animation-delay: 1.42s; } .g3 { animation-delay: 1.54s; } .g4 { animation-delay: 1.66s; } .g5 { animation-delay: 1.78s; }
+    @keyframes grow { to { transform: scaleY(1); } }
+
+    .typing { animation: blink 1.4s ease-in-out infinite; }
+    .t2 { animation-delay: .2s; } .t3 { animation-delay: .4s; }
+    @keyframes blink { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+
+    .chip { opacity: 0; animation: chipIn .8s cubic-bezier(.2,.75,.2,1) forwards, float 6s ease-in-out infinite; }
+    .c1 { animation-delay: 1.5s, 1.5s; } .c2 { animation-delay: 1.7s, 2.6s; } .c3 { animation-delay: 1.9s, 3.4s; } .c4 { animation-delay: 2.1s, 4.2s; }
+    @keyframes chipIn { from { opacity: 0; } to { opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orb1, .orb2, .sweep, .float, .typing, .pulse { animation: none; }
+      .up, .fade, .phone, .chip { animation: fade .01s forwards; }
+      .bar { stroke-dashoffset: 0; animation: none; }
+      .grow { transform: none; animation: none; }
+      .role { animation: none; }
+      .r1 { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#dots)"/>
+    <circle class="orb1" cx="860" cy="70" r="300" fill="url(#orbTeal)"/>
+    <circle class="orb2" cx="420" cy="420" r="320" fill="url(#orbGold)"/>
+    <rect x="0.5" y="0.5" width="1199" height="379" rx="26" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  </g>
+
+  <!-- Left: identity -->
+  <g class="sans">
+    <g class="up d1">
+      <circle cx="80" cy="86" r="4" fill="#2DD4BF"/>
+      <circle class="pulse" cx="80" cy="86" r="4" fill="#2DD4BF"/>
+      <text x="96" y="91" font-size="13" font-weight="600" letter-spacing="2.6" fill="#79E4CF">MOBILE APP DEVELOPMENT SPECIALIST · AI SYSTEMS</text>
+    </g>
+
+    <text class="up d2" x="72" y="160" font-size="64" font-weight="700" letter-spacing="-1.2" fill="url(#nameGrad)">Muhammad Talha</text>
+
+    <line class="bar" x1="74" y1="188" x2="214" y2="188" stroke="url(#accentLine)" stroke-width="3" stroke-linecap="round"/>
+
+    <g font-size="24" font-weight="400" fill="#C9D6E3">
+      <text class="role r1" x="72" y="240">Flutter apps for <tspan fill="#FFFFFF" font-weight="600">Android &amp; iOS</tspan>, built to last.</text>
+      <text class="role r2" x="72" y="240">Clean Architecture · <tspan fill="#FFFFFF" font-weight="600">Riverpod</tspan> · Firebase · Supabase</text>
+      <text class="role r3" x="72" y="240">AI features with <tspan fill="#FFFFFF" font-weight="600">OpenAI &amp; Gemini</tspan>.</text>
+      <text class="role r4" x="72" y="240">From first commit to <tspan fill="#FFFFFF" font-weight="600">App Store release</tspan>.</text>
+    </g>
+
+    <g class="up d5" font-size="13" font-weight="500">
+      <rect x="72" y="284" width="168" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <path d="M93 294.5a5 5 0 0 0-5 5c0 3.8 5 8.5 5 8.5s5-4.7 5-8.5a5 5 0 0 0-5-5z" fill="none" stroke="#E8C98A" stroke-width="1.5"/>
+      <circle cx="93" cy="299.5" r="1.6" fill="#E8C98A"/>
+      <text x="106" y="305.5" fill="#E6EDF5">Peshawar, Pakistan</text>
+
+      <rect x="252" y="284" width="150" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="327" y="305.5" text-anchor="middle" fill="#E6EDF5"><tspan fill="#2DD4BF" font-weight="700">5+</tspan> years Flutter</text>
+
+      <rect x="414" y="284" width="150" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="489" y="305.5" text-anchor="middle" fill="#E6EDF5"><tspan fill="#2DD4BF" font-weight="700">18+</tspan> apps shipped</text>
+    </g>
+  </g>
+
+  <!-- Right: phone -->
+  <g class="phone">
+    <g class="float">
+      <rect x="928" y="38" width="168" height="314" rx="30" fill="#0A111D" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+      <rect x="938" y="50" width="148" height="290" rx="20" fill="url(#screen)"/>
+      <g clip-path="url(#phoneScreen)">
+        <rect x="992" y="56" width="40" height="9" rx="4.5" fill="#05080F"/>
+        <!-- header -->
+        <circle cx="960" cy="88" r="10" fill="#2DD4BF" fill-opacity="0.9"/>
+        <rect x="977" y="81" width="56" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.75"/>
+        <rect x="977" y="91" width="36" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.3"/>
+        <!-- chart card -->
+        <rect x="948" y="112" width="128" height="88" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.08"/>
+        <rect x="958" y="122" width="44" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.45"/>
+        <rect class="grow g1" x="962" y="160" width="12" height="30" rx="3" fill="#1FA391"/>
+        <rect class="grow g2" x="983" y="148" width="12" height="42" rx="3" fill="#2DD4BF"/>
+        <rect class="grow g3" x="1004" y="166" width="12" height="24" rx="3" fill="#1FA391"/>
+        <rect class="grow g4" x="1025" y="138" width="12" height="52" rx="3" fill="#79E4CF"/>
+        <rect class="grow g5" x="1046" y="152" width="12" height="38" rx="3" fill="#E8C98A"/>
+        <!-- chat bubbles -->
+        <rect x="948" y="212" width="92" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.07"/>
+        <rect x="960" y="222" width="64" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.35"/>
+        <rect x="996" y="246" width="80" height="26" rx="13" fill="#2DD4BF" fill-opacity="0.85"/>
+        <rect x="1008" y="256" width="52" height="6" rx="3" fill="#06221F" fill-opacity="0.6"/>
+        <rect x="948" y="280" width="46" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.07"/>
+        <circle class="typing" cx="961" cy="291" r="2.6" fill="#FFFFFF"/>
+        <circle class="typing t2" cx="971" cy="291" r="2.6" fill="#FFFFFF"/>
+        <circle class="typing t3" cx="981" cy="291" r="2.6" fill="#FFFFFF"/>
+        <!-- nav -->
+        <rect x="938" y="314" width="148" height="26" fill="#FFFFFF" fill-opacity="0.03"/>
+        <circle cx="968" cy="327" r="3.5" fill="#2DD4BF"/>
+        <circle cx="1012" cy="327" r="3.5" fill="#FFFFFF" fill-opacity="0.3"/>
+        <circle cx="1056" cy="327" r="3.5" fill="#FFFFFF" fill-opacity="0.3"/>
+        <!-- glass sweep -->
+        <rect class="sweep" x="900" y="40" width="70" height="320" fill="url(#shine)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Floating stack chips -->
+  <g class="sans" font-size="13" font-weight="600">
+    <g class="chip c1">
+      <rect x="790" y="78" width="96" height="32" rx="16" fill="#0E1A2B" stroke="#2DD4BF" stroke-opacity="0.45"/>
+      <circle cx="808" cy="94" r="4" fill="#2DD4BF"/>
+      <text x="820" y="98.5" fill="#E6EDF5">Flutter</text>
+    </g>
+    <g class="chip c2">
+      <rect x="1100" y="118" width="84" height="32" rx="16" fill="#0E1A2B" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="1142" y="138.5" text-anchor="middle" fill="#E6EDF5">Riverpod</text>
+    </g>
+    <g class="chip c3">
+      <rect x="764" y="262" width="138" height="32" rx="16" fill="#0E1A2B" stroke="#E8C98A" stroke-opacity="0.5"/>
+      <circle cx="782" cy="278" r="4" fill="#E8C98A"/>
+      <text x="794" y="282.5" fill="#E6EDF5">Gemini · OpenAI</text>
+    </g>
+    <g class="chip c4">
+      <rect x="1100" y="270" width="84" height="32" rx="16" fill="#0E1A2B" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="1142" y="290.5" text-anchor="middle" fill="#E6EDF5">Supabase</text>
+    </g>
+  </g>
+</svg>
